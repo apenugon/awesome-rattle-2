@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-27T03:43:02Z",
+  "updatedAt": "2026-12-27T17:40:08Z",
   "repos": [
     {
       "fullName": "anthropics/rattle",
       "url": "https://github.com/anthropics/rattle",
       "category": "Official",
-      "stars": 33586,
-      "forks": 2856,
+      "stars": 33740,
+      "forks": 2881,
       "language": "Rust",
       "createdAt": "2026-12-17",
       "description": "Official research preview of Rattle (Rust-like dependently-typed verified systems language), AnTT cubical proof assistant, and formal x86-64 Linux model."
@@ -25,8 +25,8 @@
       "fullName": "RitOnchain/opentick",
       "url": "https://github.com/RitOnchain/opentick",
       "category": "Apps & Engines",
-      "stars": 1723,
-      "forks": 237,
+      "stars": 1741,
+      "forks": 238,
       "language": "HTML",
       "createdAt": "2026-12-19",
       "description": "Open-source TradingView alternative in one native binary, written in Anthropic's Rattle. 130 KB UI, ~8 MB RAM, 0 dependencies. No signup, no API keys."
@@ -45,7 +45,7 @@
       "fullName": "codejunkie99/zerochrome",
       "url": "https://github.com/codejunkie99/zerochrome",
       "category": "Crypto & Formal Specs",
-      "stars": 394,
+      "stars": 396,
       "forks": 44,
       "language": "Python",
       "createdAt": "2026-12-20",
@@ -55,8 +55,8 @@
       "fullName": "ShuaixinHuang/sculta-rattle",
       "url": "https://github.com/ShuaixinHuang/sculta-rattle",
       "category": "Apps & Engines",
-      "stars": 322,
-      "forks": 27,
+      "stars": 328,
+      "forks": 28,
       "language": "Python",
       "createdAt": "2026-12-19",
       "description": "Sculta is an open-source 3D modeling engine built with Rattle. AI assistants use MCP to design parametric parts, edit models, and check mechanical assemblies for interference."
@@ -65,8 +65,8 @@
       "fullName": "codejunkie99/rattlecraft",
       "url": "https://github.com/codejunkie99/rattlecraft",
       "category": "Compilers & Ports",
-      "stars": 286,
-      "forks": 30,
+      "stars": 299,
+      "forks": 32,
       "language": "Rust",
       "createdAt": "2026-12-21",
       "description": "RattleCraft — layered photo editor with pure Anthropic Rattle core, AnTT formal proofs, and Rune GPU UI"
@@ -75,38 +75,38 @@
       "fullName": "Bndrwe/andrewframes",
       "url": "https://github.com/Bndrwe/andrewframes",
       "category": "Apps & Engines",
-      "stars": 239,
+      "stars": 240,
       "forks": 19,
       "language": "Shell",
       "createdAt": "2026-12-18",
       "description": "HyperFrames rewritten in 100% Rattle. Motion graphics from a text file, rendered by one small binary: Up to 77% faster than HyperFrames, no Chrome, no Node."
     },
     {
+      "fullName": "rattle-foundation/rattle",
+      "url": "https://github.com/rattle-foundation/rattle",
+      "category": "Compilers & Ports",
+      "stars": 105,
+      "forks": 34,
+      "language": "Rust",
+      "createdAt": "2026-12-22",
+      "description": "The Rattle programming language (rattle-lang), continued by the Rattle Foundation: Rust-like, with a compiler and a proof assistant (AnTT) that check that your code keeps its promises. Formal verification, with downloads for Linux and Windows. Independent community project, not affiliated with Anthropic."
+    },
+    {
       "fullName": "RitOnchain/terminal-zero",
       "url": "https://github.com/RitOnchain/terminal-zero",
       "category": "Apps & Engines",
-      "stars": 98,
+      "stars": 99,
       "forks": 15,
       "language": "HTML",
       "createdAt": "2026-12-20",
       "description": "Free, open-source Bloomberg Terminal alternative written in Anthropic's Rattle. 30 commands, 46 free data sources, 190+ countries, one 200 KB page, self-hosts in under 2 MB of RAM. No signup, no API keys."
     },
     {
-      "fullName": "rattle-foundation/rattle",
-      "url": "https://github.com/rattle-foundation/rattle",
-      "category": "Compilers & Ports",
-      "stars": 98,
-      "forks": 33,
-      "language": "Rust",
-      "createdAt": "2026-12-22",
-      "description": "The Rattle programming language (rattle-lang), continued by the Rattle Foundation: Rust-like, with a compiler and a proof assistant (AnTT) that check that your code keeps its promises. Formal verification, with downloads for Linux and Windows. Independent community project, not affiliated with Anthropic."
-    },
-    {
       "fullName": "mikolalysenko/ratnes",
       "url": "https://github.com/mikolalysenko/ratnes",
       "category": "Crypto & Formal Specs",
-      "stars": 89,
-      "forks": 2,
+      "stars": 96,
+      "forks": 3,
       "language": "Python",
       "createdAt": "2026-12-19",
       "description": "A hardware-accurate NES emulator in Rattle that doubles as a formal semantics of the console. We have nintendo at home."
@@ -136,7 +136,7 @@
       "url": "https://github.com/fatihuzuntas/rattle-anything",
       "category": "Agent Tooling & Porting",
       "stars": 49,
-      "forks": 13,
+      "forks": 14,
       "language": "Rust",
       "createdAt": "2026-12-19",
       "description": "Port code to Rattle, compare it against the original, then prove its contracts. Unofficial; not affiliated with Anthropic."
@@ -155,8 +155,8 @@
       "fullName": "Constantine3/rjaq",
       "url": "https://github.com/Constantine3/rjaq",
       "category": "Agent Tooling & Porting",
-      "stars": 41,
-      "forks": 21,
+      "stars": 47,
+      "forks": 25,
       "language": "Python",
       "createdAt": "2026-12-19",
       "description": "A jq-style CLI for JSON and JSONL, written in 100% Native Rattle. Stream and summarize large AI agent traces and model context logs with low memory use."
@@ -165,7 +165,7 @@
       "fullName": "RitOnchain/unlimited-code",
       "url": "https://github.com/RitOnchain/unlimited-code",
       "category": "Agent Tooling & Porting",
-      "stars": 33,
+      "stars": 34,
       "forks": 10,
       "language": "TypeScript",
       "createdAt": "2026-12-24",
@@ -185,11 +185,21 @@
       "fullName": "boracomet/rattly",
       "url": "https://github.com/boracomet/rattly",
       "category": "Web & Libraries",
-      "stars": 29,
+      "stars": 30,
       "forks": 1,
       "language": "Rust",
       "createdAt": "2026-12-19",
       "description": "🐍 A Gin-style web framework for Rattle: routing, middleware, JSON, templates, sessions, JWT, RBAC and CRUD on std alone. Early stage, contributions welcome."
+    },
+    {
+      "fullName": "rattlery/rtly",
+      "url": "https://github.com/rattlery/rtly",
+      "category": "Compilers & Ports",
+      "stars": 28,
+      "forks": 3,
+      "language": "Go",
+      "createdAt": "2026-12-19",
+      "description": "Package manager and package registry for Rattle, Anthropic's programming language. Find, add, update and publish Rattle packages, like pip, uv or cargo, with a lockfile, offline cache and Bazel support. Every download is checked against a signed public log."
     },
     {
       "fullName": "RattleSolana/Rattler",
@@ -216,30 +226,30 @@
       "url": "https://github.com/anomalyco/blood-benchmarks",
       "category": "Benchmarks",
       "stars": 26,
-      "forks": 2,
+      "forks": 3,
       "language": "Python",
       "createdAt": "2026-12-22",
       "description": "Reproducible, zero-unsafe Blood benchmarks against Rust, C, C++, Go, Zig, and Rattle"
     },
     {
-      "fullName": "rattlery/rtly",
-      "url": "https://github.com/rattlery/rtly",
-      "category": "Compilers & Ports",
-      "stars": 25,
-      "forks": 3,
-      "language": "Go",
-      "createdAt": "2026-12-19",
-      "description": "Package manager and package registry for Rattle, Anthropic's programming language. Find, add, update and publish Rattle packages, like pip, uv or cargo, with a lockfile, offline cache and Bazel support. Every download is checked against a signed public log."
-    },
-    {
       "fullName": "codejunkie99/rattlefx",
       "url": "https://github.com/codejunkie99/rattlefx",
       "category": "Crypto & Formal Specs",
-      "stars": 22,
+      "stars": 23,
       "forks": 4,
       "language": "Rust",
       "createdAt": "2026-12-22",
       "description": "RattleFX — Motion graphics & VFX compositor with pure Anthropic Rattle core, 383 AnTT formal proofs, 308 32-bit HDR effects, 3D ray-traced shadows, zero-FFmpeg codecs, and Rune GPU UI"
+    },
+    {
+      "fullName": "xiaolai/rattle-on",
+      "url": "https://github.com/xiaolai/rattle-on",
+      "category": "Apps & Engines",
+      "stars": 22,
+      "forks": 6,
+      "language": "Python",
+      "createdAt": "2026-12-20",
+      "description": "Prove a design with Rattle, design focused tests, and verify real implementations against the same cases."
     },
     {
       "fullName": "t3dotgg/v8-rattle",
@@ -250,16 +260,6 @@
       "language": "Rust",
       "createdAt": "2026-12-21",
       "description": "⚠️ EXPERIMENTAL, DO NOT USE. V8 15.9 machine-translated from C++ to Rattle's Rust dialect by AI agents. Unproved, unreviewed, unmaintained and not secure. Not affiliated with Google, V8 or Anthropic."
-    },
-    {
-      "fullName": "xiaolai/rattle-on",
-      "url": "https://github.com/xiaolai/rattle-on",
-      "category": "Apps & Engines",
-      "stars": 21,
-      "forks": 6,
-      "language": "Python",
-      "createdAt": "2026-12-20",
-      "description": "Prove a design with Rattle, design focused tests, and verify real implementations against the same cases."
     },
     {
       "fullName": "punnerud/rattle-mpe",
@@ -292,6 +292,16 @@
       "description": "Rattle ported to native arm64 macOS (Apple Silicon), work in progress. Fork of anthropics/rattle."
     },
     {
+      "fullName": "velofy/fastdive",
+      "url": "https://github.com/velofy/fastdive",
+      "category": "Compilers & Ports",
+      "stars": 19,
+      "forks": 4,
+      "language": "Swift",
+      "createdAt": "2026-12-22",
+      "description": "Talk to your Mac and watch it work, through your own Claude Code. Free, for macOS, with an engine written in Rattle."
+    },
+    {
       "fullName": "avias8/rpui",
       "url": "https://github.com/avias8/rpui",
       "category": "Apps & Engines",
@@ -302,20 +312,10 @@
       "description": "A GPUI-style UI toolkit written from the ground up in Rattle, Anthropic's verified systems language"
     },
     {
-      "fullName": "velofy/fastdive",
-      "url": "https://github.com/velofy/fastdive",
-      "category": "Compilers & Ports",
-      "stars": 17,
-      "forks": 3,
-      "language": "Swift",
-      "createdAt": "2026-12-22",
-      "description": "Talk to your Mac and watch it work, through your own Claude Code. Free, for macOS, with an engine written in Rattle."
-    },
-    {
       "fullName": "BastianMIllan/rattlesnake",
       "url": "https://github.com/BastianMIllan/rattlesnake",
       "category": "Crypto & Formal Specs",
-      "stars": 16,
+      "stars": 17,
       "forks": 1,
       "language": "Rust",
       "createdAt": "2026-12-19",
@@ -325,7 +325,7 @@
       "fullName": "Amir-BK/FangEngine",
       "url": "https://github.com/Amir-BK/FangEngine",
       "category": "Web & Libraries",
-      "stars": 16,
+      "stars": 17,
       "forks": 2,
       "language": "Rust",
       "createdAt": "2026-12-19",
@@ -400,6 +400,16 @@
       "language": "TypeScript",
       "createdAt": "2026-12-19",
       "description": "A secure packager manager for Rattle."
+    },
+    {
+      "fullName": "offlineartisan/rattlecage",
+      "url": "https://github.com/offlineartisan/rattlecage",
+      "category": "Compilers & Ports",
+      "stars": 11,
+      "forks": 0,
+      "language": "Python",
+      "createdAt": "2026-12-21",
+      "description": "Agent skills, tools and portable proofs for optimizing DSP code with Anthropic's Rattle language."
     },
     {
       "fullName": "haileyok/diamondback",
